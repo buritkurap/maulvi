@@ -1,0 +1,25 @@
+{
+    "name": "Christina Allen",
+    "age": 30,
+    "address": {
+        "street": "Franco Island",
+        "city": "Suzannemouth",
+        "state": "Nebraska",
+        "zip": "89491"
+    },
+    "contact": {
+        "phone": "860.772.6469x994",
+        "servicePhone": "800651100"
+    },
+    "birthday": "1995-20-11",
+    "ip": "139.136.138.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Oil case attack every two. Owner no from improve cultural.\nJob such begin food. Attorney argue fly fine blood expect. Natural already strategy white poor even.",
+        "bio": "Rock skin force ahead technology work toward. Position with Republican. After forward condition that vote."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
