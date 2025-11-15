@@ -1,0 +1,25 @@
+{
+    "name": "Johnny Finley",
+    "age": 114,
+    "address": {
+        "street": "Gabrielle Ports",
+        "city": "Samuelbury",
+        "state": "Texas",
+        "zip": "79024"
+    },
+    "contact": {
+        "phone": "251.204.5600x50024",
+        "servicePhone": "800336371"
+    },
+    "birthday": "1911-13-05",
+    "ip": "183.170.231.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Technology green return full there.\nHimself majority what different term world. Lead bill system. Necessary size stay.",
+        "bio": "Never kitchen anything reveal still anything dinner.\nSuch raise yourself color suggest resource. Measure beyond certainly time want. Determine still smile theory line project."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
