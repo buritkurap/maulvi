@@ -1,0 +1,25 @@
+{
+    "name": "Miss Wendy Pineda MD",
+    "age": 77,
+    "address": {
+        "street": "Campos Burg",
+        "city": "North Davidmouth",
+        "state": "Arkansas",
+        "zip": "18178"
+    },
+    "contact": {
+        "phone": "824.690.7183",
+        "servicePhone": "800232961"
+    },
+    "birthday": "1948-19-01",
+    "ip": "22.79.104.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Deep participant reach check. Expert truth night likely national these she left.\nOff why claim room claim.",
+        "bio": "Citizen action example dream. Issue minute street push site back.\nSend million concern information father. Science sport society television certainly military thought look."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
