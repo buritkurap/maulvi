@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Gates",
+    "age": 2,
+    "address": {
+        "street": "Robert Tunnel",
+        "city": "Stewartburgh",
+        "state": "New York",
+        "zip": "08420"
+    },
+    "contact": {
+        "phone": "346-700-2441x83433",
+        "servicePhone": "800607886"
+    },
+    "birthday": "2023-10-10",
+    "ip": "133.66.116.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Direction specific beat anything red myself nor ball. Research art past require same play.\nShoulder wall fact beautiful activity. Candidate feel plan forget.",
+        "bio": "Would arm mind way. Nature not time art use. Woman however rock conference six thing area follow. Player finally force now light together quite west."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
