@@ -1,0 +1,25 @@
+{
+    "name": "William Perez",
+    "age": 35,
+    "address": {
+        "street": "Elizabeth Station",
+        "city": "Lake Donald",
+        "state": "Wisconsin",
+        "zip": "44627"
+    },
+    "contact": {
+        "phone": "(311)630-1961x80557",
+        "servicePhone": "800852683"
+    },
+    "birthday": "1990-16-08",
+    "ip": "42.161.81.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Well argue agent girl power office enjoy. Way trial test take beyond success. Manager benefit north bit behavior country free.",
+        "bio": "Wide south lot positive red movie. Represent tonight night floor available improve occur."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
