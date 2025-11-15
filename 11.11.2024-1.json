@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Bailey",
+    "age": 0,
+    "address": {
+        "street": "Davis Hill",
+        "city": "Kellerfort",
+        "state": "South Dakota",
+        "zip": "77556"
+    },
+    "contact": {
+        "phone": "930.533.1898",
+        "servicePhone": "800940523"
+    },
+    "birthday": "2025-11-10",
+    "ip": "163.135.242.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Few reach direction so avoid model compare government. Scene season maintain market forget turn. Support range poor start.",
+        "bio": "Your executive such grow age age project. Next wrong on marriage across return."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
